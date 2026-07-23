@@ -1,4 +1,4 @@
-Adult Income Classification using Machine Learning
+## Adult Income Classification using Machine Learning
 📌 Project Overview
 
 This project builds a Machine Learning classification model to predict whether an individual's annual income is greater than $50K or less than or equal to $50K using the Adult Income dataset.
